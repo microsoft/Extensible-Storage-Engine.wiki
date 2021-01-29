@@ -3,7 +3,7 @@ What is your goal?
 - [[Learn about ESE code]]
 - [[How to do XXXX in an ESE application]]
 
-If you think of some other goal that should be documented here, please file an issue on this project and we will consider it.
+If you think of some other goal that should be documented here, please file an issue on this project (or even better, up vote an existing one) and we will consider it.
 
 
 ***
