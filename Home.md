@@ -13,4 +13,4 @@ Later we will add:
 - Debugging your ESE application with the ESE debugger extension.
 - Contributing a feature or bug fix to ESE
   - A list of smaller, starter features.
-
+- Learn about ESE format
